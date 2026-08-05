@@ -1,29 +1,34 @@
 # ASP.NET Handbook
 
-A complete, practical, from-zero-to-professional handbook for building modern web applications and APIs with **C# and ASP.NET Core**.
+A comprehensive, practical handbook for **ASP.NET Core backend development** — from your very first line of C# to designing, securing, deploying, and scaling production-grade .NET systems.
 
-No prior experience assumed. No fluff. Every concept explained, every example runnable, every phase building toward production-grade skills.
+Backend only. Frontend is intentionally out of scope. No fluff — every topic in a logical order, each explained in its own dedicated file under `docs/`.
 
 ---
 
 ## About
 
-The ASP.NET Handbook is a single, structured learning resource that takes you from your very first line of C# all the way to designing, securing, deploying, and scaling production .NET applications — and beyond.
+This handbook is a single, structured learning reference that takes you through the entire ASP.NET Core track, step by step:
 
-Most tutorials teach you a feature in isolation. This handbook teaches you a **path**. Each phase assumes nothing beyond the previous one, pairs every concept with hands-on examples, and culminates in capstone projects that mirror real-world development.
+- **Foundations first** — version control, the C# language, OOP, and design principles.
+- **Data & persistence** — SQL, LINQ, EF Core, and Dapper.
+- **Testing** — writing tests that protect your code from day one.
+- **ASP.NET Core** — MVC and Web API, from pipeline internals to real projects.
+- **Essential .NET topics** — the patterns, tools, and techniques professional teams actually use.
+- **Architecture & design** — Clean Architecture, Vertical Slice, DDD, and TDD.
+- **Containers & cloud** — Docker, Kubernetes, Terraform, and the major cloud providers.
+- **Advanced backend & scale** — real-time apps, message brokers, microservices, and search.
 
-The philosophy is simple:
+The content is organized as a sequence that covers the skills and concepts you need across your whole career as a **Backend Developer / Backend Engineer**. Every topic or tool lives in its own markdown file under `docs/`, linked from the table of contents below.
 
-- **Learn by building** — every phase ends with something you can run.
-- **Progressive difficulty** — concepts are layered, never dumped.
-- **Production mindset** — patterns used by professional teams are introduced from day one, not bolted on at the end.
+> **Note:** Frontend technologies (HTML, CSS, JavaScript, and frontend frameworks such as Angular, React, or Vue) are deliberately excluded. This is a backend-focused reference.
 
 ---
 
 ## Who This Is For
 
 - **Complete beginners** with no C# or programming experience.
-- **Developers coming from other languages** (JavaScript, Python, Java, PHP) who want to learn .NET properly.
+- **Developers from other languages** (JavaScript, Python, Java, PHP) who want to learn .NET properly.
 - **Students** looking for a structured curriculum that goes beyond their coursework.
 - **Working developers** who want to deepen their ASP.NET Core skills and reach professional-level architecture.
 
@@ -31,170 +36,343 @@ The philosophy is simple:
 
 ## Prerequisites
 
-Before you start, you need:
-
-- A computer running **Windows, macOS, or Linux** (any modern machine will do).
-- The **.NET SDK** installed — the current LTS versions (`.NET 8`, `.NET 10`) are recommended. Download from [dotnet.microsoft.com](https://dotnet.microsoft.com/).
-- An editor — **Visual Studio**, **Visual Studio Code** (with the C# extension), or **JetBrains Rider**. Any of them works; the handbook is editor-agnostic.
+- A computer running **Windows, macOS, or Linux**.
+- The **.NET SDK** installed — any current LTS version.
+- An editor: **Visual Studio**, **Visual Studio Code** (with the C# extension), or **JetBrains Rider** — the handbook is editor-agnostic.
 - Basic comfort with a terminal/command line.
 
-That's it. **No C# experience, no database experience, no web experience required** — all of it is taught inside the handbook.
+That's it. **No C#, database, or web experience is required** — everything is taught inside the handbook.
 
 ---
 
 ## The Learning Path
 
-| Phase | Level | Focus |
-|-------|-------|-------|
-| [Phase 0 — Foundations](#phase-0--foundations-the-absolute-basics) | Beginner | C#, .NET, tooling |
-| [Phase 1 — Your First ASP.NET Core App](#phase-1--beginner-your-first-aspnet-core-app) | Beginner | Web fundamentals, MVC |
-| [Phase 2 — Building Web APIs](#phase-2--intermediate-building-web-apis) | Intermediate | REST, EF Core, APIs |
-| [Phase 3 — Security & Real-World Features](#phase-3--advanced-security--real-world-features) | Advanced | Auth, caching, real-time |
-| [Phase 4 — Architecture & Production Readiness](#phase-4--professional-architecture--production-readiness) | Professional | Clean architecture, testing, DevOps |
-| [Phase 5 — Scale, Cloud & Modern Patterns](#phase-5--beyond-professional-scale-cloud--modern-patterns) | Beyond | Microservices, cloud, performance |
+Follow the topics in order. Each one builds on the ones before it.
+
+| # | Topic | File |
+|---|-------|------|
+| 01 | Git & GitHub | [docs/01-git-and-github.md](docs/01-git-and-github.md) |
+| 02 | C# | [docs/02-csharp.md](docs/02-csharp.md) |
+| 03 | OOP | [docs/03-oop.md](docs/03-oop.md) |
+| 04 | SOLID Principles | [docs/04-solid-principles.md](docs/04-solid-principles.md) |
+| 05 | Database | [docs/05-database.md](docs/05-database.md) |
+| 06 | LINQ | [docs/06-linq.md](docs/06-linq.md) |
+| 07 | EF Core (ORM) | [docs/07-ef-core.md](docs/07-ef-core.md) |
+| 08 | Dapper (ORM) | [docs/08-dapper.md](docs/08-dapper.md) |
+| 09 | Unit Testing | [docs/09-unit-testing.md](docs/09-unit-testing.md) |
+| 10 | ASP.NET Core | [docs/10-aspnet-core.md](docs/10-aspnet-core.md) |
+| 11 | ASP.NET Core Projects | [docs/11-aspnet-core-projects.md](docs/11-aspnet-core-projects.md) |
+| 12 | Important Topics in .NET | [docs/12-important-topics/](docs/12-important-topics/) |
+| 13 | Agile | [docs/13-agile.md](docs/13-agile.md) |
+| 14 | Design Patterns | [docs/14-design-patterns.md](docs/14-design-patterns.md) |
+| 15 | Clean Architecture | [docs/15-clean-architecture.md](docs/15-clean-architecture.md) |
+| 16 | Vertical Slice Architecture | [docs/16-vertical-slice-architecture.md](docs/16-vertical-slice-architecture.md) |
+| 17 | Docker | [docs/17-docker.md](docs/17-docker.md) |
+| 18 | SignalR | [docs/18-signalr.md](docs/18-signalr.md) |
+| 19 | Cloud: Azure / AWS / GCP | [docs/19-cloud.md](docs/19-cloud.md) |
+| 20 | DDD | [docs/20-ddd.md](docs/20-ddd.md) |
+| 21 | TDD | [docs/21-tdd.md](docs/21-tdd.md) |
+| 22 | MongoDB / PostgreSQL / MySQL / Redis | [docs/22-databases.md](docs/22-databases.md) |
+| 23 | Web API Architectural Styles | [docs/23-web-api-architectural-styles.md](docs/23-web-api-architectural-styles.md) |
+| 24 | Message Brokers | [docs/24-message-brokers.md](docs/24-message-brokers.md) |
+| 25 | Kubernetes | [docs/25-kubernetes.md](docs/25-kubernetes.md) |
+| 26 | Terraform | [docs/26-terraform.md](docs/26-terraform.md) |
+| 27 | Microservices | [docs/27-microservices.md](docs/27-microservices.md) |
+| 28 | Elasticsearch | [docs/28-elasticsearch.md](docs/28-elasticsearch.md) |
+| 29 | Other Topics | [docs/29-other-topics.md](docs/29-other-topics.md) |
 
 ---
 
-### Phase 0 — Foundations (The Absolute Basics)
+### 01. Git & GitHub — [docs/01-git-and-github.md](docs/01-git-and-github.md)
 
-*Level: Beginner · Goal: become comfortable writing and running C# code*
+Version control fundamentals and collaboration.
 
-Before touching the web, you need a solid foundation in the language and the platform. This phase covers:
+- Git fundamentals: commits, branches, merging, rebasing
+- Remote repositories and the GitHub workflow
+- Collaboration: pull requests, code review, team workflows
 
-- What **.NET** is — .NET Framework vs .NET Core vs modern .NET, and why it matters.
-- Installing the SDK and understanding the **dotnet CLI** (`new`, `run`, `build`, `test`, `add package`).
-- Project templates and the anatomy of a .NET solution (`.sln`, `.csproj`, folders, namespaces).
-- **C# essentials**: variables, value vs reference types, operators, control flow, loops.
-- **Object-oriented programming**: classes, structs, inheritance, interfaces, polymorphism.
-- **Async/await** and the `Task` model — the foundation of every modern .NET app.
-- **Generics and LINQ** — writing type-safe, expressive code.
-- **NuGet** — finding, installing, and managing packages.
-- Exception handling, strings, collections, and everyday C# idioms.
+### 02. C# — [docs/02-csharp.md](docs/02-csharp.md)
 
-> **Capstone:** a small console application (e.g., a task manager) that exercises OOP, LINQ, and async I/O.
+The language itself, from first program to advanced features.
 
----
+- Language fundamentals: types, variables, operators, control flow, methods
+- Collections, strings, and exception handling
+- Advanced features: generics, delegates, events, async/await
+- Problem solving with C#
 
-### Phase 1 — Beginner: Your First ASP.NET Core App
+### 03. OOP — [docs/03-oop.md](docs/03-oop.md)
 
-*Level: Beginner · Goal: understand how ASP.NET Core works end to end*
+Object-oriented programming, the heart of C#.
 
-This phase takes you from "hello world" to a working web application you actually understand:
+- Classes, objects, interfaces, structs
+- The four pillars: encapsulation, inheritance, polymorphism, abstraction
+- Object relationships: composition, aggregation, association
+- Applied OOP through hands-on projects
 
-- How **ASP.NET Core** works — the request pipeline, Kestrel, and how a web server differs from a console app.
-- **Middleware** — what it is, how to write custom middleware, and pipeline ordering.
-- **Routing** — conventional and attribute routing.
-- The **MVC pattern** — Models, Views, Controllers, and how they fit together.
-- **Razor Pages** — the simpler page-based alternative to MVC.
-- **Model binding and validation** — `[Required]`, `[Range]`, custom validators, and `ModelState`.
-- **Dependency Injection** — why it exists, the three lifetimes (`Singleton`, `Scoped`, `Transient`), and how to register services.
-- **Configuration** — `appsettings.json`, environment variables, and the options pattern.
-- **Logging** — `ILogger`, log levels, and structured logging basics.
-- **Environments** — Development vs Production and `launchSettings.json`.
-- Serving static files, views with Razor syntax, and form handling.
+### 04. SOLID Principles — [docs/04-solid-principles.md](docs/04-solid-principles.md)
 
-> **Capstone:** a small CRUD web app (e.g., a blog or contact manager) using Razor Pages or MVC with validation and DI.
+The five principles that keep code maintainable.
 
----
+- Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion
+- Design principles beyond SOLID
+- Applying SOLID in real systems
 
-### Phase 2 — Intermediate: Building Web APIs
+### 05. Database — [docs/05-database.md](docs/05-database.md)
 
-*Level: Intermediate · Goal: build real, data-driven REST APIs*
+Relational databases and SQL.
 
-Now you build what most modern .NET jobs are about — APIs:
+- SQL fundamentals with SQL Server
+- Relational design: modeling, normalization, relationships, constraints
+- Indexes and query performance
+- Transactions and concurrency
+- How databases work under the hood
+- SQL problem solving
 
-- **RESTful API design** — resources, verbs, and status codes done right.
-- **Controllers vs Minimal APIs** — when to use which, and how they compare.
-- **HTTP fundamentals** — requests, responses, headers, content negotiation.
-- **JSON with System.Text.Json** — serialization options, naming policies, cycles.
-- Action results (`Ok`, `Created`, `NoContent`, `Problem`), model binding from body/query/route.
-- **OpenAPI / Swagger** — documenting and exploring your API automatically.
-- **Entity Framework Core** — `DbContext`, migrations, `DbSet`, LINQ-to-entities.
-- Database design — relationships (one-to-many, many-to-many), seeding, indexes.
-- **DTOs and mapping** — why you never expose entities directly, AutoMapper vs manual mapping.
-- **Global error handling** — exception middleware and RFC 7807 problem details.
-- API basics — **CORS**, HTTPS enforcement, and versioning.
+### 06. LINQ — [docs/06-linq.md](docs/06-linq.md)
 
-> **Capstone:** a fully functional REST API (e.g., a bookstore or e-commerce catalog) with EF Core, migrations, validation, and Swagger documentation.
+Querying collections and data with LINQ.
 
----
+- Query syntax vs method syntax
+- Deferred execution and lazy evaluation
+- Filtering, projection, ordering, grouping, joins
+- LINQ to Objects and beyond
 
-### Phase 3 — Advanced: Security & Real-World Features
+### 07. EF Core (ORM) — [docs/07-ef-core.md](docs/07-ef-core.md)
 
-*Level: Advanced · Goal: make your apps secure, fast, and real-time*
+The primary ORM for .NET.
 
-Production apps need more than CRUD. This phase covers:
+- From ADO.NET to ORMs
+- DbContext, DbSet, and change tracking
+- Migrations and schema management
+- Relationships, eager/lazy loading, LINQ-to-entities
+- Performance considerations
 
-- **Authentication vs authorization** — the mental model that prevents security bugs.
-- **ASP.NET Core Identity** — user registration, login, roles, and claims.
-- **JWT bearer tokens** — issuing, validating, and refreshing tokens.
-- **Authorization** — role-based, policy-based, and resource-based authorization.
-- **Security best practices** — password hashing (never store plaintext), secrets management, OWASP basics.
-- **Caching** — in-memory, distributed, and response caching; when caching hurts.
-- **Background work** — `IHostedService`, `BackgroundService`, and scheduled jobs.
-- **Real-time apps with SignalR** — WebSockets, hubs, and live updates.
-- File uploads and streaming, pagination/filtering/sorting in APIs.
-- **Rate limiting** — protecting your API from abuse.
-- **Resilience** — `HttpClientFactory`, retries, and circuit breakers with Polly.
+### 08. Dapper (ORM) — [docs/08-dapper.md](docs/08-dapper.md)
 
-> **Capstone:** secure a multi-user app with Identity + JWT, role-based access, caching, and a SignalR live-notification feature.
+The lightweight, fast micro-ORM.
 
----
+- Dapper fundamentals: CRUD and parameterized queries
+- Generic Repository Pattern with Dapper
+- Choosing between Dapper and EF Core
 
-### Phase 4 — Professional: Architecture & Production Readiness
+### 09. Unit Testing — [docs/09-unit-testing.md](docs/09-unit-testing.md)
 
-*Level: Professional · Goal: write code that teams can maintain, test, and ship*
+Testing code the right way.
 
-This is where you stop writing "working" code and start writing **professional** software:
+- Testing fundamentals: AAA, naming, test structure
+- xUnit, NUnit, and MSTest
+- Mocking and test doubles
+- Writing maintainable, meaningful tests
 
-- **Clean Architecture** (Onion) and **Vertical Slice** — separating concerns that actually stay separated.
-- **CQRS with MediatR** — commands, queries, and pipelines.
-- Repository patterns — when they help, and when they're needless abstraction.
-- **SOLID principles** in real ASP.NET code, not textbook examples.
-- **Unit testing** — xUnit, mocking with NSubstitute/Moq, FluentAssertions.
-- **Integration testing** — `WebApplicationFactory`, in-memory databases, and Testcontainers.
-- Test-driven development workflow with ASP.NET Core.
-- **Health checks** and readiness/liveness probes.
-- **Structured logging with Serilog** — sinks, enrichment, and correlation IDs.
-- **Observability** — metrics and tracing with OpenTelemetry.
-- **Docker** — containerizing your app, multi-stage builds, compose for local dev.
-- **CI/CD** — GitHub Actions and Azure DevOps pipelines: build, test, and deploy automatically.
-- Deployment — Kestrel vs IIS, Azure App Service, Linux hosting.
+### 10. ASP.NET Core — [docs/10-aspnet-core.md](docs/10-aspnet-core.md)
 
-> **Capstone:** take an existing phase-3 app and professionalize it — clean architecture, full test suite, containerization, and a CI/CD pipeline.
+The framework itself: MVC, Web API, and everything in between.
 
----
+- How ASP.NET Core works: Kestrel and the request pipeline
+- Middleware: what it is, custom middleware, pipeline ordering
+- MVC: models, views, controllers, Razor syntax
+- Web API: routing, model binding, validation, action results
+- Dependency injection and the three lifetimes
+- Configuration, logging, and environments
+- Static files, forms, and view data
 
-### Phase 5 — Beyond Professional: Scale, Cloud & Modern Patterns
+### 11. ASP.NET Core Projects — [docs/11-aspnet-core-projects.md](docs/11-aspnet-core-projects.md)
 
-*Level: Beyond · Goal: design systems, not just applications*
+Capstone projects that put everything together.
 
-The final phase is about breadth, scale, and staying current:
+- E-Commerce application (MVC)
+- Blog application (MVC)
+- Web API with Clean Architecture and CQRS
+- E-Commerce API
+- Applied architectures: N-Tier, Clean, Onion
+- Architecture templates and project ideas
 
-- **Microservices** — what they really buy you, and when to avoid them.
-- **Event-driven architecture** — message queues (RabbitMQ, Azure Service Bus), events vs commands.
-- **gRPC** — high-performance RPC for internal services.
-- **GraphQL with HotChocolate** — when it beats REST.
-- **Distributed caching with Redis**.
-- Background job frameworks — **Hangfire**, **Quartz.NET**.
-- **Cloud-native development on Azure** — storage, databases, and managed services.
-- **Blazor** — full-stack .NET in the browser.
-- **Performance tuning** — profiling, benchmarking with BenchmarkDotNet, allocation-free paths.
-- **Minimal APIs at scale** — organizing, versioning, and securing them.
-- **.NET Native AOT** — what it is, when it matters, and its trade-offs.
-- Security hardening and penetration testing basics.
-- Contributing to open source and staying current with the .NET ecosystem.
+### 12. Important Topics in .NET — [docs/12-important-topics/](docs/12-important-topics/)
 
-> **Capstone:** design and build a small event-driven system with multiple services, a message broker, and Redis — deployed to the cloud.
+Essential topics and tools every .NET developer should know.
+
+- Repository Pattern & Unit of Work — [repository-pattern-and-unitofwork.md](docs/12-important-topics/repository-pattern-and-unitofwork.md)
+- Working with Files — [working-with-files.md](docs/12-important-topics/working-with-files.md)
+- Rate Limiting — [rate-limiting.md](docs/12-important-topics/rate-limiting.md)
+- Logging with Serilog — [logging-with-serilog.md](docs/12-important-topics/logging-with-serilog.md)
+- Specification Pattern — [specification-pattern.md](docs/12-important-topics/specification-pattern.md)
+- Minimal API — [minimal-api.md](docs/12-important-topics/minimal-api.md)
+- FastEndpoints — [fastendpoints.md](docs/12-important-topics/fastendpoints.md)
+- Background jobs:
+  - Hangfire — [hangfire.md](docs/12-important-topics/hangfire.md)
+  - Quartz — [quartz.md](docs/12-important-topics/quartz.md)
+  - TickerQ — [tickerq.md](docs/12-important-topics/tickerq.md)
+- Benchmarking with BenchmarkDotNet — [benchmarkdotnet.md](docs/12-important-topics/benchmarkdotnet.md)
+- ASP.NET Core Identity — [identity.md](docs/12-important-topics/identity.md)
+- JWT — [jwt.md](docs/12-important-topics/jwt.md)
+- Refresh Tokens — [refresh-tokens.md](docs/12-important-topics/refresh-tokens.md)
+- Health Checks — [health-checks.md](docs/12-important-topics/health-checks.md)
+- Interview Preparation — [interview-preparation.md](docs/12-important-topics/interview-preparation.md)
+
+**Prompt Engineering & AI-Assisted Development** — [prompt-engineering-and-ai-coding.md](docs/12-important-topics/prompt-engineering-and-ai-coding.md)
+
+- Prompt engineering fundamentals
+- MCP (Model Context Protocol)
+- AI coding assistants: Claude Code, Cursor, Windsurf, Replit
+
+### 13. Agile — [docs/13-agile.md](docs/13-agile.md)
+
+How software teams actually work.
+
+- Agile principles and mindset
+- Scrum and Kanban
+- Project management fundamentals
+- Requirements, teamwork, and feature delivery
+
+### 14. Design Patterns — [docs/14-design-patterns.md](docs/14-design-patterns.md)
+
+Reusable solutions to recurring design problems.
+
+- Creational, structural, and behavioral patterns
+- When to use each pattern — and when not to
+- Refactoring toward better design
+
+### 15. Clean Architecture — [docs/15-clean-architecture.md](docs/15-clean-architecture.md)
+
+Architecture that keeps business logic independent.
+
+- Layers and the dependency rule
+- Onion architecture
+- CQRS with MediatR
+- Applying Clean Architecture in real projects
+
+### 16. Vertical Slice Architecture — [docs/16-vertical-slice-architecture.md](docs/16-vertical-slice-architecture.md)
+
+Organizing code by feature instead of technical layer.
+
+- Feature-based organization
+- Vertical Slice vs Clean Architecture
+- Combining both approaches
+- Overview of other architectures: N-Tier, Onion, Event-Driven
+
+### 17. Docker — [docs/17-docker.md](docs/17-docker.md)
+
+Containerizing .NET applications.
+
+- Containers, images, and registries
+- Dockerfile and multi-stage builds
+- docker-compose for local development
+- Containerizing ASP.NET Core apps
+
+### 18. SignalR — [docs/18-signalr.md](docs/18-signalr.md)
+
+Real-time communication for ASP.NET Core.
+
+- Real-time web and WebSockets
+- Hubs and clients
+- Practical apps: chat, live dashboards, stock tickers, notifications
+
+### 19. Cloud: Azure / AWS / GCP — [docs/19-cloud.md](docs/19-cloud.md)
+
+Deploying and running .NET apps in the cloud.
+
+- Cloud fundamentals and deployment
+- Azure: App Service, storage, databases, managed services
+- AWS: EC2, S3, RDS, Lambda
+- GCP: core services
+- Publishing ASP.NET Core apps to the cloud
+
+### 20. DDD (Domain-Driven Design) — [docs/20-ddd.md](docs/20-ddd.md)
+
+Modeling complex business domains.
+
+- Ubiquitous language and domain modeling
+- Entities, value objects, and aggregates
+- Bounded contexts and domain events
+- Tackling complexity in business domains
+
+### 21. TDD (Test-Driven Development) — [docs/21-tdd.md](docs/21-tdd.md)
+
+Writing tests first, code second.
+
+- The red-green-refactor cycle
+- Writing tests before implementation
+- Applying TDD alongside architecture patterns
+
+### 22. Databases: MongoDB / PostgreSQL / MySQL / Redis — [docs/22-databases.md](docs/22-databases.md)
+
+The databases .NET developers use beyond SQL Server.
+
+- MongoDB: documents, CRUD, integration with .NET
+- PostgreSQL: features, SQL, integration with .NET
+- MySQL: SQL, integration with .NET
+- Redis: caching, data structures, integration with .NET
+
+### 23. Web API Architectural Styles — [docs/23-web-api-architectural-styles.md](docs/23-web-api-architectural-styles.md)
+
+The different ways to build APIs.
+
+- GraphQL
+- SOAP
+- gRPC
+- Choosing the right style for the job
+
+### 24. Message Brokers — [docs/24-message-brokers.md](docs/24-message-brokers.md)
+
+Decoupling services with messaging.
+
+- Messaging fundamentals: queues, topics, publish/subscribe
+- RabbitMQ
+- Kafka
+- Messaging patterns with .NET
+
+### 25. Kubernetes — [docs/25-kubernetes.md](docs/25-kubernetes.md)
+
+Orchestrating containers in production.
+
+- Container orchestration concepts
+- Pods, deployments, and services
+- Running .NET apps on Kubernetes
+- Kubernetes alongside Docker
+
+### 26. Terraform — [docs/26-terraform.md](docs/26-terraform.md)
+
+Infrastructure as Code.
+
+- Terraform fundamentals
+- Managing cloud infrastructure declaratively
+- Applying Terraform to .NET deployments
+
+### 27. Microservices — [docs/27-microservices.md](docs/27-microservices.md)
+
+Designing systems, not just applications.
+
+- Service decomposition
+- Inter-service communication: sync vs async
+- API Gateway, service discovery, resilience
+- Distributed systems challenges
+- When NOT to use microservices
+
+### 28. Elasticsearch — [docs/28-elasticsearch.md](docs/28-elasticsearch.md)
+
+Search and analytics at scale.
+
+- Search engine fundamentals: indexing and queries
+- Elasticsearch concepts: documents, mappings, aggregations
+- Integration with .NET
+
+### 29. Other Topics — [docs/29-other-topics.md](docs/29-other-topics.md)
+
+Useful topics that didn't fit a specific track.
+
+- Integration Testing
+- GitHub Actions (CI/CD)
+- Jenkins (CI/CD)
 
 ---
 
 ## How to Use This Handbook
 
-1. **Follow the phases in order.** Each phase builds directly on the previous one. Skipping ahead will cost you more time than it saves.
+1. **Follow the topics in order.** Each one builds directly on the ones before it. Skipping ahead will cost you more time than it saves.
 2. **Code along.** Reading is not learning. Type every example yourself — muscle memory matters.
-3. **Finish the capstones.** They exist to force you to apply everything without hand-holding.
-4. **Don't rush.** The goal is understanding, not completion. It's normal to spend weeks in a phase.
+3. **Build the projects.** The projects exist to force you to apply everything without hand-holding.
+4. **Use it as a reference.** Once you finish the path, come back to any topic whenever you need it.
+5. **Don't rush.** The goal is understanding, not completion. It's normal to spend weeks on a topic.
 
 ---
 
@@ -202,24 +380,56 @@ The final phase is about breadth, scale, and staying current:
 
 ```
 asp.net-handbook/
-├── 00-foundations/          # Phase 0 — C#, .NET, tooling
-├── 01-beginner/             # Phase 1 — ASP.NET Core basics, MVC, Razor Pages
-├── 02-intermediate/         # Phase 2 — Web APIs, EF Core, DTOs
-├── 03-advanced/             # Phase 3 — Security, caching, SignalR
-├── 04-professional/         # Phase 4 — Architecture, testing, DevOps
-├── 05-beyond/               # Phase 5 — Microservices, cloud, performance
-├── samples/                 # Standalone runnable example projects
-└── README.md                # You are here
+├── ASP.NET Roadmap.md            # The original roadmap this handbook is based on
+├── README.md                     # You are here — the handbook index
+└── docs/                         # Handbook content — one file per topic/tool
+    ├── 01-git-and-github.md
+    ├── 02-csharp.md
+    ├── 03-oop.md
+    ├── 04-solid-principles.md
+    ├── 05-database.md
+    ├── 06-linq.md
+    ├── 07-ef-core.md
+    ├── 08-dapper.md
+    ├── 09-unit-testing.md
+    ├── 10-aspnet-core.md
+    ├── 11-aspnet-core-projects.md
+    ├── 12-important-topics/
+    │   ├── repository-pattern-and-unitofwork.md
+    │   ├── working-with-files.md
+    │   ├── rate-limiting.md
+    │   ├── logging-with-serilog.md
+    │   ├── specification-pattern.md
+    │   ├── minimal-api.md
+    │   ├── fastendpoints.md
+    │   ├── hangfire.md
+    │   ├── quartz.md
+    │   ├── tickerq.md
+    │   ├── benchmarkdotnet.md
+    │   ├── identity.md
+    │   ├── jwt.md
+    │   ├── refresh-tokens.md
+    │   ├── health-checks.md
+    │   ├── interview-preparation.md
+    │   └── prompt-engineering-and-ai-coding.md
+    ├── 13-agile.md
+    ├── 14-design-patterns.md
+    ├── 15-clean-architecture.md
+    ├── 16-vertical-slice-architecture.md
+    ├── 17-docker.md
+    ├── 18-signalr.md
+    ├── 19-cloud.md
+    ├── 20-ddd.md
+    ├── 21-tdd.md
+    ├── 22-databases.md
+    ├── 23-web-api-architectural-styles.md
+    ├── 24-message-brokers.md
+    ├── 25-kubernetes.md
+    ├── 26-terraform.md
+    ├── 27-microservices.md
+    ├── 28-elasticsearch.md
+    └── 29-other-topics.md
 ```
-
----
-
-## Resources & Recommended Tools
-
-- **Official documentation** — [learn.microsoft.com/aspnet/core](https://learn.microsoft.com/aspnet/core) is the authoritative reference for every topic in this handbook.
-- **.NET downloads & releases** — [dotnet.microsoft.com](https://dotnet.microsoft.com/) for SDKs, runtimes, and LTS schedules.
-- **ASP.NET Core source** — [github.com/dotnet/aspnetcore](https://github.com/dotnet/aspnetcore), open source; reading it is how professionals stay sharp.
-- **The .NET Blog** — official announcements on new versions and breaking changes.
 
 ---
 
@@ -228,8 +438,8 @@ asp.net-handbook/
 Contributions are welcome and appreciated. This handbook gets better with every correction, clarification, and new example.
 
 - **Found a mistake?** Open an issue describing the error and the correct information.
-- **Want to add a topic?** Open a PR with a complete, runnable example and a clear explanation.
-- **Quality expectations** — examples must compile, explanations must be accurate, and every addition must fit the progressive structure of the handbook.
+- **Want to add a topic?** Open a PR with a complete, well-explained markdown file that fits the existing structure.
+- **Quality expectations** — explanations must be accurate, and every addition must fit the progressive structure of the handbook.
 
 ---
 
