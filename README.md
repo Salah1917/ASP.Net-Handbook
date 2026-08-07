@@ -51,6 +51,7 @@ Follow the topics in order. Each one builds on the ones before it.
 
 | # | Topic | File |
 |---|-------|------|
+| 00 | Introduction | [docs/00-introduction.md](docs/00-introduction.md) |
 | 01 | Git & GitHub | [docs/01-git-and-github.md](docs/01-git-and-github.md) |
 | 02 | C# | [docs/02-csharp.md](docs/02-csharp.md) |
 | 03 | OOP | [docs/03-oop.md](docs/03-oop.md) |
@@ -82,6 +83,16 @@ Follow the topics in order. Each one builds on the ones before it.
 | 29 | Other Topics | [docs/29-other-topics.md](docs/29-other-topics.md) |
 
 ---
+
+### 00. Introduction — [docs/00-introduction.md](docs/00-introduction.md)
+
+The ASP.NET backend development path — where it leads and how to walk it.
+
+- What .NET is and what you can build with it
+- Why ASP.NET Core for backend development
+- Backend vs Full-Stack career paths
+- The complete roadmap at a glance
+- Videos to watch before you start
 
 ### 01. Git & GitHub — [docs/01-git-and-github.md](docs/01-git-and-github.md)
 
@@ -383,6 +394,7 @@ asp.net-handbook/
 ├── ASP.NET Roadmap.md            # The original roadmap this handbook is based on
 ├── README.md                     # You are here — the handbook index
 └── docs/                         # Handbook content — one file per topic/tool
+    ├── 00-introduction.md
     ├── 01-git-and-github.md
     ├── 02-csharp.md
     ├── 03-oop.md
