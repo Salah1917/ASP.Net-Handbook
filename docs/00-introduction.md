@@ -118,4 +118,4 @@ Every resource in this handbook (courses, books, channels, articles) has been **
 
 The journey begins with the foundations: **Git & GitHub** — version control, the first tool every professional developer uses, and the prerequisite for everything that follows.
 
-[→ 01. Git & GitHub](01-git-and-github.md)
+[→ 01. Git & GitHub — Day 1: Git Basics](01-git-and-github/day-1-git-basics.md)
