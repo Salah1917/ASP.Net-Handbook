@@ -1,7 +1,7 @@
 # 01. Git & GitHub — Day 2: Branching & History
 
 > **Topic 01** is split into three study days:
-> [Day 1: Git Basics](day-1-git-basics.md) → [Day 2: Branching & History](day-2-branching-and-history.md) → [Day 3: GitHub & Collaboration](day-3-github-collaboration.md)
+> [Day 1: Git Basics](git-basics.md) → [Day 2: Branching & History](branching-and-history.md) → [Day 3: GitHub & Collaboration](github-collaboration.md)
 >
 > Today: branches, merging, rebasing — and how to undo almost anything safely.
 
@@ -156,4 +156,4 @@ git reflog     # your safety net — shows where HEAD has been
 
 Tomorrow your local skills go online: **GitHub** — remotes, pushing, pull requests, and how professional teams collaborate around a shared repository.
 
-[→ Day 3: GitHub & Collaboration](day-3-github-collaboration.md)
+[→ Day 3: GitHub & Collaboration](github-collaboration.md)

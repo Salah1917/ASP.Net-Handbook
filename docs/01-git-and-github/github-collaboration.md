@@ -1,7 +1,7 @@
 # 01. Git & GitHub — Day 3: GitHub & Collaboration
 
 > **Topic 01** is split into three study days:
-> [Day 1: Git Basics](day-1-git-basics.md) → [Day 2: Branching & History](day-2-branching-and-history.md) → [Day 3: GitHub & Collaboration](day-3-github-collaboration.md)
+> [Day 1: Git Basics](git-basics.md) → [Day 2: Branching & History](branching-and-history.md) → [Day 3: GitHub & Collaboration](github-collaboration.md)
 >
 > Today: taking your Git skills online — remotes, pull requests, code review, and the workflow teams actually use.
 

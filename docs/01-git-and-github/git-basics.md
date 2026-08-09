@@ -1,7 +1,7 @@
 # 01. Git & GitHub — Day 1: Git Basics
 
 > **Topic 01** is split into three study days:
-> [Day 1: Git Basics](day-1-git-basics.md) → [Day 2: Branching & History](day-2-branching-and-history.md) → [Day 3: GitHub & Collaboration](day-3-github-collaboration.md)
+> [Day 1: Git Basics](git-basics.md) → [Day 2: Branching & History](branching-and-history.md) → [Day 3: GitHub & Collaboration](github-collaboration.md)
 >
 > Today: what version control is, how Git tracks your files, and your first commits.
 
@@ -162,4 +162,4 @@ The roadmap recommends the following for Git & GitHub. **Pick one course now** �
 
 Today you learned to save snapshots. Tomorrow you learn the real superpower: **branching** — running experiments and parallel lines of work without breaking anything.
 
-[→ Day 2: Branching & History](day-2-branching-and-history.md)
+[→ Day 2: Branching & History](branching-and-history.md)

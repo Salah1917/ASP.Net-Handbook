@@ -98,9 +98,9 @@ The ASP.NET backend development path — where it leads and how to walk it.
 
 Version control fundamentals and collaboration, split into three study days.
 
-- Day 1 — Git basics — [day-1-git-basics.md](docs/01-git-and-github/day-1-git-basics.md)
-- Day 2 — Branching & history — [day-2-branching-and-history.md](docs/01-git-and-github/day-2-branching-and-history.md)
-- Day 3 — GitHub & collaboration — [day-3-github-collaboration.md](docs/01-git-and-github/day-3-github-collaboration.md)
+- Day 1 — Git basics — [git-basics.md](docs/01-git-and-github/git-basics.md)
+- Day 2 — Branching & history — [branching-and-history.md](docs/01-git-and-github/branching-and-history.md)
+- Day 3 — GitHub & collaboration — [github-collaboration.md](docs/01-git-and-github/github-collaboration.md)
 
 ### 02. C# — [docs/02-csharp.md](docs/02-csharp.md)
 
@@ -396,9 +396,9 @@ asp.net-handbook/
 └── docs/                         # Handbook content — one file per topic/tool
     ├── 00-introduction.md
     ├── 01-git-and-github/
-    │   ├── day-1-git-basics.md
-    │   ├── day-2-branching-and-history.md
-    │   └── day-3-github-collaboration.md
+    │   ├── git-basics.md
+    │   ├── branching-and-history.md
+    │   └── github-collaboration.md
     ├── 02-csharp.md
     ├── 03-oop.md
     ├── 04-solid-principles.md
