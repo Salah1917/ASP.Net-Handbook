@@ -139,4 +139,4 @@ GitHub is public by default. A leak there is a real incident — treat it that w
 
 Git & GitHub is done — version control is now a habit, not a lecture. The real language work begins: **C#**, the language you'll use to build every backend system in this handbook.
 
-[→ 02. C#](../02-csharp.md)
+[→ 02. C# — Day 1: First Program & Fundamentals](../02-csharp/first-program-and-fundamentals.md)

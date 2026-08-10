@@ -53,7 +53,7 @@ Follow the topics in order. Each one builds on the ones before it.
 |---|-------|------|
 | 00 | Introduction | [docs/00-introduction.md](docs/00-introduction.md) |
 | 01 | Git & GitHub | [docs/01-git-and-github/](docs/01-git-and-github/) |
-| 02 | C# | [docs/02-csharp.md](docs/02-csharp.md) |
+| 02 | C# | [docs/02-csharp/](docs/02-csharp/) |
 | 03 | OOP | [docs/03-oop.md](docs/03-oop.md) |
 | 04 | SOLID Principles | [docs/04-solid-principles.md](docs/04-solid-principles.md) |
 | 05 | Database | [docs/05-database.md](docs/05-database.md) |
@@ -102,14 +102,16 @@ Version control fundamentals and collaboration, split into three study days.
 - Day 2 — Branching & history — [branching-and-history.md](docs/01-git-and-github/branching-and-history.md)
 - Day 3 — GitHub & collaboration — [github-collaboration.md](docs/01-git-and-github/github-collaboration.md)
 
-### 02. C# — [docs/02-csharp.md](docs/02-csharp.md)
+### 02. C# — [docs/02-csharp/](docs/02-csharp/)
 
-The language itself, from first program to advanced features.
+The language itself, from first program to advanced features, split into four study days.
 
-- Language fundamentals: types, variables, operators, control flow, methods
-- Collections, strings, and exception handling
-- Advanced features: generics, delegates, events, async/await
-- Problem solving with C#
+- Day 1 — First program & fundamentals — [first-program-and-fundamentals.md](docs/02-csharp/first-program-and-fundamentals.md)
+- Day 2 — Control flow & methods *(coming next)*
+- Day 3 — Collections, strings & exceptions *(coming next)*
+- Day 4 — Advanced C#: generics, delegates, events, async/await *(coming next)*
+
+Planned coverage: language fundamentals (types, variables, operators, control flow, methods), collections and strings, exception handling, advanced features, and problem solving with C#.
 
 ### 03. OOP — [docs/03-oop.md](docs/03-oop.md)
 
@@ -399,7 +401,11 @@ asp.net-handbook/
     │   ├── git-basics.md
     │   ├── branching-and-history.md
     │   └── github-collaboration.md
-    ├── 02-csharp.md
+    ├── 02-csharp/
+    │   ├── first-program-and-fundamentals.md
+    │   ├── control-flow-and-methods.md       (planned)
+    │   ├── collections-strings-and-exceptions.md  (planned)
+    │   └── advanced-csharp-features.md       (planned)
     ├── 03-oop.md
     ├── 04-solid-principles.md
     ├── 05-database.md
