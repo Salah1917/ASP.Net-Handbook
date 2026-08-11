@@ -107,7 +107,7 @@ Version control fundamentals and collaboration, split into three study days.
 The language itself, from first program to advanced features, split into four study days.
 
 - Day 1 — First program & fundamentals — [first-program-and-fundamentals.md](docs/02-csharp/first-program-and-fundamentals.md)
-- Day 2 — Control flow & methods *(coming next)*
+- Day 2 — Control flow & methods — [control-flow-and-methods.md](docs/02-csharp/control-flow-and-methods.md)
 - Day 3 — Collections, strings & exceptions *(coming next)*
 - Day 4 — Advanced C#: generics, delegates, events, async/await *(coming next)*
 
@@ -403,7 +403,7 @@ asp.net-handbook/
     │   └── github-collaboration.md
     ├── 02-csharp/
     │   ├── first-program-and-fundamentals.md
-    │   ├── control-flow-and-methods.md       (planned)
+    │   ├── control-flow-and-methods.md
     │   ├── collections-strings-and-exceptions.md  (planned)
     │   └── advanced-csharp-features.md       (planned)
     ├── 03-oop.md
