@@ -108,7 +108,7 @@ The language itself, from first program to advanced features, split into four st
 
 - Day 1 — First program & fundamentals — [first-program-and-fundamentals.md](docs/02-csharp/first-program-and-fundamentals.md)
 - Day 2 — Control flow & methods — [control-flow-and-methods.md](docs/02-csharp/control-flow-and-methods.md)
-- Day 3 — Collections, strings & exceptions *(coming next)*
+- Day 3 — Collections, strings & exceptions — [collections-strings-and-exceptions.md](docs/02-csharp/collections-strings-and-exceptions.md)
 - Day 4 — Advanced C#: generics, delegates, events, async/await *(coming next)*
 
 Planned coverage: language fundamentals (types, variables, operators, control flow, methods), collections and strings, exception handling, advanced features, and problem solving with C#.
@@ -404,7 +404,7 @@ asp.net-handbook/
     ├── 02-csharp/
     │   ├── first-program-and-fundamentals.md
     │   ├── control-flow-and-methods.md
-    │   ├── collections-strings-and-exceptions.md  (planned)
+    │   ├── collections-strings-and-exceptions.md
     │   └── advanced-csharp-features.md       (planned)
     ├── 03-oop.md
     ├── 04-solid-principles.md
