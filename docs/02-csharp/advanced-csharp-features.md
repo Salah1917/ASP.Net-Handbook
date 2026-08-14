@@ -230,4 +230,4 @@ You can write real C#: variables, control flow, methods, collections, error hand
 
 The next topic is where C# gets its soul: **OOP** — classes, objects, and the four pillars that organize everything you'll build.
 
-[→ 03. OOP](../03-oop.md)
+[→ 03. OOP — Day 1: Classes & Objects](../03-oop/classes-and-objects.md)

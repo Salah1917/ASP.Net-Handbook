@@ -54,7 +54,7 @@ Follow the topics in order. Each one builds on the ones before it.
 | 00 | Introduction | [docs/00-introduction.md](docs/00-introduction.md) |
 | 01 | Git & GitHub | [docs/01-git-and-github/](docs/01-git-and-github/) |
 | 02 | C# | [docs/02-csharp/](docs/02-csharp/) |
-| 03 | OOP | [docs/03-oop.md](docs/03-oop.md) |
+| 03 | OOP | [docs/03-oop/](docs/03-oop/) |
 | 04 | SOLID Principles | [docs/04-solid-principles.md](docs/04-solid-principles.md) |
 | 05 | Database | [docs/05-database.md](docs/05-database.md) |
 | 06 | LINQ | [docs/06-linq.md](docs/06-linq.md) |
@@ -113,14 +113,15 @@ The language itself, from first program to advanced features, split into four st
 
 Covers: language fundamentals (types, variables, operators, control flow, methods), collections and strings, exception handling, nullability, generics, delegates, events, async/await, modern C# features, and problem solving with C#.
 
-### 03. OOP — [docs/03-oop.md](docs/03-oop.md)
+### 03. OOP — [docs/03-oop/](docs/03-oop/)
 
-Object-oriented programming, the heart of C#.
+Object-oriented programming, the heart of C#, split into three study days.
 
-- Classes, objects, interfaces, structs
-- The four pillars: encapsulation, inheritance, polymorphism, abstraction
-- Object relationships: composition, aggregation, association
-- Applied OOP through hands-on projects
+- Day 1 — Classes & objects — [classes-and-objects.md](docs/03-oop/classes-and-objects.md)
+- Day 2 — Inheritance, polymorphism & abstraction *(coming next)*
+- Day 3 — Object relationships & applied OOP *(coming next)*
+
+Planned coverage: classes, objects, interfaces, structs; the four pillars (encapsulation, inheritance, polymorphism, abstraction); object relationships (composition, aggregation, association); applied OOP through hands-on projects.
 
 ### 04. SOLID Principles — [docs/04-solid-principles.md](docs/04-solid-principles.md)
 
@@ -406,7 +407,10 @@ asp.net-handbook/
     │   ├── control-flow-and-methods.md
     │   ├── collections-strings-and-exceptions.md
     │   └── advanced-csharp-features.md
-    ├── 03-oop.md
+    ├── 03-oop/
+    │   ├── classes-and-objects.md
+    │   ├── inheritance-and-polymorphism.md   (planned)
+    │   └── object-relationships-and-project.md   (planned)
     ├── 04-solid-principles.md
     ├── 05-database.md
     ├── 06-linq.md
