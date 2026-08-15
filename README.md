@@ -119,9 +119,9 @@ Object-oriented programming, the heart of C#, split into three study days.
 
 - Day 1 — Classes & objects — [classes-and-objects.md](docs/03-oop/classes-and-objects.md)
 - Day 2 — Inheritance, polymorphism & abstraction — [inheritance-and-polymorphism.md](docs/03-oop/inheritance-and-polymorphism.md)
-- Day 3 — Object relationships & applied OOP *(coming next)*
+- Day 3 — Object relationships & applied OOP — [object-relationships-and-project.md](docs/03-oop/object-relationships-and-project.md)
 
-Planned coverage: classes, objects, interfaces, structs; the four pillars (encapsulation, inheritance, polymorphism, abstraction); object relationships (composition, aggregation, association); applied OOP through hands-on projects.
+Covers: classes, objects, interfaces, structs; the four pillars (encapsulation, inheritance, polymorphism, abstraction); object relationships (composition, aggregation, association); applied OOP through a hands-on MiniBookstore project.
 
 ### 04. SOLID Principles — [docs/04-solid-principles.md](docs/04-solid-principles.md)
 
@@ -410,7 +410,7 @@ asp.net-handbook/
     ├── 03-oop/
     │   ├── classes-and-objects.md
     │   ├── inheritance-and-polymorphism.md
-    │   └── object-relationships-and-project.md   (planned)
+    │   └── object-relationships-and-project.md
     ├── 04-solid-principles.md
     ├── 05-database.md
     ├── 06-linq.md
