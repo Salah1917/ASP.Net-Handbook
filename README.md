@@ -118,7 +118,7 @@ Covers: language fundamentals (types, variables, operators, control flow, method
 Object-oriented programming, the heart of C#, split into three study days.
 
 - Day 1 — Classes & objects — [classes-and-objects.md](docs/03-oop/classes-and-objects.md)
-- Day 2 — Inheritance, polymorphism & abstraction *(coming next)*
+- Day 2 — Inheritance, polymorphism & abstraction — [inheritance-and-polymorphism.md](docs/03-oop/inheritance-and-polymorphism.md)
 - Day 3 — Object relationships & applied OOP *(coming next)*
 
 Planned coverage: classes, objects, interfaces, structs; the four pillars (encapsulation, inheritance, polymorphism, abstraction); object relationships (composition, aggregation, association); applied OOP through hands-on projects.
@@ -409,7 +409,7 @@ asp.net-handbook/
     │   └── advanced-csharp-features.md
     ├── 03-oop/
     │   ├── classes-and-objects.md
-    │   ├── inheritance-and-polymorphism.md   (planned)
+    │   ├── inheritance-and-polymorphism.md
     │   └── object-relationships-and-project.md   (planned)
     ├── 04-solid-principles.md
     ├── 05-database.md
