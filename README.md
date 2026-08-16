@@ -127,9 +127,7 @@ Covers: classes, objects, interfaces, structs; the four pillars (encapsulation, 
 
 The five principles that keep code maintainable.
 
-- Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion
-- Design principles beyond SOLID
-- Applying SOLID in real systems
+Covers: single responsibility, open/closed, Liskov substitution, interface segregation, dependency inversion, and how the five reinforce each other.
 
 ### 05. Database — [docs/05-database.md](docs/05-database.md)
 
