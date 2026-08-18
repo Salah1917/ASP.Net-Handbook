@@ -56,7 +56,7 @@ Follow the topics in order. Each one builds on the ones before it.
 | 02 | C# | [docs/02-csharp/](docs/02-csharp/) |
 | 03 | OOP | [docs/03-oop/](docs/03-oop/) |
 | 04 | SOLID Principles | [docs/04-solid-principles.md](docs/04-solid-principles.md) |
-| 05 | Database | [docs/05-database.md](docs/05-database.md) |
+| 05 | Database | [docs/05-database/](docs/05-database/) |
 | 06 | LINQ | [docs/06-linq.md](docs/06-linq.md) |
 | 07 | EF Core (ORM) | [docs/07-ef-core.md](docs/07-ef-core.md) |
 | 08 | Dapper (ORM) | [docs/08-dapper.md](docs/08-dapper.md) |
@@ -129,16 +129,15 @@ The five principles that keep code maintainable.
 
 Covers: single responsibility, open/closed, Liskov substitution, interface segregation, dependency inversion, and how the five reinforce each other.
 
-### 05. Database — [docs/05-database.md](docs/05-database.md)
+### 05. Database — [docs/05-database/](docs/05-database/)
 
-Relational databases and SQL.
+Relational databases and SQL with SQL Server, split into three study days.
 
-- SQL fundamentals with SQL Server
-- Relational design: modeling, normalization, relationships, constraints
-- Indexes and query performance
-- Transactions and concurrency
-- How databases work under the hood
-- SQL problem solving
+- Day 1 — SQL fundamentals — [sql-fundamentals.md](docs/05-database/sql-fundamentals.md)
+- Day 2 — Relationships, JOINs & normalization — [relationships-and-joins.md](docs/05-database/relationships-and-joins.md)
+- Day 3 — Indexes, transactions & advanced queries *(coming next)*
+
+Covers: relational model, CREATE/INSERT/SELECT/UPDATE/DELETE, constraints, foreign keys, JOINs, normalization (1NF/2NF/3NF), indexes, transactions, GROUP BY, HAVING, subqueries.
 
 ### 06. LINQ — [docs/06-linq.md](docs/06-linq.md)
 
@@ -410,7 +409,10 @@ asp.net-handbook/
     │   ├── inheritance-and-polymorphism.md
     │   └── object-relationships-and-project.md
     ├── 04-solid-principles.md
-    ├── 05-database.md
+    ├── 05-database/
+    │   ├── sql-fundamentals.md
+    │   ├── relationships-and-joins.md
+    │   └── indexes-transactions-and-advanced.md   (planned)
     ├── 06-linq.md
     ├── 07-ef-core.md
     ├── 08-dapper.md

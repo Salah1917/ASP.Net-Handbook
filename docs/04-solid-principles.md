@@ -270,4 +270,4 @@ When you see code with long `if`/`switch` chains, methods that do five things at
 
 Your classes are clean, structured, and SOLID. The next step is persisting them: **databases** — SQL fundamentals, relational design, and the CRUD operations that power every real application.
 
-[→ 05. Databases](../05-database.md)
+[→ 05. Databases — Day 1: SQL Fundamentals](../05-database/sql-fundamentals.md)
