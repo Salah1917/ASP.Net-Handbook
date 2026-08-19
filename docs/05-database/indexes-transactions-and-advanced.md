@@ -170,6 +170,78 @@ SELECT
 FROM Books;
 ```
 
+### Common Table Expressions (CTEs)
+
+A CTE (`WITH` clause) creates a temporary named result set — like a subquery, but readable and reusable within a single statement. Essential for complex reporting queries.
+
+```sql
+-- Monthly revenue for 2025
+WITH MonthlyRevenue AS (
+    SELECT
+        YEAR(OrderDate) AS OrderYear,
+        MONTH(OrderDate) AS OrderMonth,
+        SUM(TotalAmount) AS Revenue
+    FROM Orders
+    WHERE YEAR(OrderDate) = 2025
+    GROUP BY YEAR(OrderDate), MONTH(OrderDate)
+)
+SELECT * FROM MonthlyRevenue
+ORDER BY OrderMonth;
+```
+
+CTEs also support **recursion** — useful for hierarchical data (org charts, category trees):
+
+```sql
+-- Recursive CTE: find all sub-categories under a parent
+WITH CategoryTree AS (
+    SELECT Id, Name, ParentId
+    FROM Categories
+    WHERE Name = 'Electronics'  -- the root
+
+    UNION ALL
+
+    SELECT c.Id, c.Name, c.ParentId
+    FROM Categories c
+    INNER JOIN CategoryTree ct ON c.ParentId = ct.Id
+)
+SELECT * FROM CategoryTree;
+```
+
+### Window Functions
+
+Window functions perform calculations across a set of rows *without collapsing them* (unlike `GROUP BY`). They "slide" a window over the result and compute per row.
+
+```sql
+-- Rank customers by total spending, without losing individual rows
+SELECT
+    c.Name,
+    SUM(o.TotalAmount) AS TotalSpent,
+    RANK() OVER (ORDER BY SUM(o.TotalAmount) DESC) AS SpendingRank
+FROM Customers c
+INNER JOIN Orders o ON o.CustomerId = c.Id
+GROUP BY c.Id, c.Name;
+```
+
+Common window functions:
+
+| Function | Purpose |
+|----------|---------|
+| `ROW_NUMBER()` | Sequential number (no ties) |
+| `RANK()` | Rank with gaps on ties |
+| `DENSE_RANK()` | Rank without gaps on ties |
+| `LAG(col, 1)` | Previous row's value |
+| `LEAD(col, 1)` | Next row's value |
+
+```sql
+-- Compare each order to the previous order for the same customer
+SELECT
+    CustomerId,
+    OrderDate,
+    TotalAmount,
+    LAG(TotalAmount) OVER (PARTITION BY CustomerId ORDER BY OrderDate) AS PrevOrderAmount
+FROM Orders;
+```
+
 ---
 
 ## Putting It Together — A Complex Query
@@ -203,7 +275,9 @@ Trace each line back to its section: table references and `LEFT JOIN` (Day 2), `
 3. **GROUP BY** — write a query showing each product's total units sold and total revenue, sorted by revenue descending.
 4. **HAVING** — filter the above to show only products with more than 10 units sold.
 5. **Subquery** — find every customer whose total spending is above the average.
-6. **SQL practice** — the roadmap specifically recommends this: solve at least 10 problems from the [LeetCode SQL 50](https://leetcode.com/studyplan/top-sql-50/) list.
+6. **CTE** — write a CTE that calculates monthly revenue, then query it for the top 3 months.
+7. **Window function** — rank all customers by total orders using `RANK()`.
+8. **SQL practice** — the roadmap specifically recommends this: solve at least 10 problems from the [LeetCode SQL 50](https://leetcode.com/studyplan/top-sql-50/) list.
 
 ---
 

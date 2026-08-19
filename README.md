@@ -135,7 +135,7 @@ Relational databases and SQL with SQL Server, split into three study days.
 
 - Day 1 — SQL fundamentals — [sql-fundamentals.md](docs/05-database/sql-fundamentals.md)
 - Day 2 — Relationships, JOINs & normalization — [relationships-and-joins.md](docs/05-database/relationships-and-joins.md)
-- Day 3 — Indexes, transactions & advanced queries *(coming next)*
+- Day 3 — Indexes, transactions & advanced queries — [indexes-transactions-and-advanced.md](docs/05-database/indexes-transactions-and-advanced.md)
 
 Covers: relational model, CREATE/INSERT/SELECT/UPDATE/DELETE, constraints, foreign keys, JOINs, normalization (1NF/2NF/3NF), indexes, transactions, GROUP BY, HAVING, subqueries.
 
@@ -412,7 +412,7 @@ asp.net-handbook/
     ├── 05-database/
     │   ├── sql-fundamentals.md
     │   ├── relationships-and-joins.md
-    │   └── indexes-transactions-and-advanced.md   (planned)
+    │   └── indexes-transactions-and-advanced.md
     ├── 06-linq.md
     ├── 07-ef-core.md
     ├── 08-dapper.md
