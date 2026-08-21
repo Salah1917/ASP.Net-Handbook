@@ -275,4 +275,4 @@ From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md) — pick **one** course t
 
 LINQ queries in-memory collections perfectly. But when your data lives in a database, writing raw SQL strings in C# is fragile — schema changes silently break your code. **EF Core** takes the LINQ you just learned and translates it into SQL automatically, giving you type-safe database queries without writing a single SQL string.
 
-[→ 07. EF Core (ORM)](../07-ef-core.md)
+[→ 07. EF Core — Day 1: From ADO.NET to EF Core](../07-ef-core/from-ado-to-ef-core.md)

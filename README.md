@@ -58,7 +58,7 @@ Follow the topics in order. Each one builds on the ones before it.
 | 04 | SOLID Principles | [docs/04-solid-principles.md](docs/04-solid-principles.md) |
 | 05 | Database | [docs/05-database/](docs/05-database/) |
 | 06 | LINQ | [docs/06-linq.md](docs/06-linq.md) |
-| 07 | EF Core (ORM) | [docs/07-ef-core.md](docs/07-ef-core.md) |
+| 07 | EF Core (ORM) | [docs/07-ef-core/](docs/07-ef-core/) |
 | 08 | Dapper (ORM) | [docs/08-dapper.md](docs/08-dapper.md) |
 | 09 | Unit Testing | [docs/09-unit-testing.md](docs/09-unit-testing.md) |
 | 10 | ASP.NET Core | [docs/10-aspnet-core.md](docs/10-aspnet-core.md) |
@@ -143,20 +143,17 @@ Covers: relational model, CREATE/INSERT/SELECT/UPDATE/DELETE, constraints, forei
 
 Querying collections and data with LINQ.
 
-- Query syntax vs method syntax
-- Deferred execution and lazy evaluation
-- Filtering, projection, ordering, grouping, joins
-- LINQ to Objects and beyond
+Covers: query syntax vs method syntax, deferred execution, filtering, projection, ordering, grouping, aggregation, SelectMany, Zip, and LINQ to Objects.
 
-### 07. EF Core (ORM) — [docs/07-ef-core.md](docs/07-ef-core.md)
+### 07. EF Core (ORM) — [docs/07-ef-core/](docs/07-ef-core/)
 
-The primary ORM for .NET.
+The primary ORM for .NET, split into three study days.
 
-- From ADO.NET to ORMs
-- DbContext, DbSet, and change tracking
-- Migrations and schema management
-- Relationships, eager/lazy loading, LINQ-to-entities
-- Performance considerations
+- Day 1 — From ADO.NET to EF Core — [from-ado-to-ef-core.md](docs/07-ef-core/from-ado-to-ef-core.md)
+- Day 2 — CRUD & relationships — [crud-and-relationships.md](docs/07-ef-core/crud-and-relationships.md)
+- Day 3 — Migrations, loading & performance — [migrations-loading-and-performance.md](docs/07-ef-core/migrations-loading-and-performance.md)
+
+Covers: ADO.NET basics, DbContext, DbSet, LINQ-to-entities, change tracking, CRUD operations, one-to-one/one-to-many/many-to-many relationships, Fluent API, migrations, eager/lazy loading, N+1 problem, performance tips.
 
 ### 08. Dapper (ORM) — [docs/08-dapper.md](docs/08-dapper.md)
 
@@ -414,7 +411,10 @@ asp.net-handbook/
     │   ├── relationships-and-joins.md
     │   └── indexes-transactions-and-advanced.md
     ├── 06-linq.md
-    ├── 07-ef-core.md
+    ├── 07-ef-core/
+    │   ├── from-ado-to-ef-core.md
+    │   ├── crud-and-relationships.md
+    │   └── migrations-loading-and-performance.md
     ├── 08-dapper.md
     ├── 09-unit-testing.md
     ├── 10-aspnet-core.md
