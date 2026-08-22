@@ -165,10 +165,7 @@ Covers: Dapper fundamentals, parameterized queries, CRUD operations, multi-mappi
 
 Testing code the right way.
 
-- Testing fundamentals: AAA, naming, test structure
-- xUnit, NUnit, and MSTest
-- Mocking and test doubles
-- Writing maintainable, meaningful tests
+Covers: AAA pattern, naming conventions, xUnit (Fact/Theory), assertions, Moq (mocks/stubs), test doubles, testing services, exception testing, and what makes a good test.
 
 ### 10. ASP.NET Core — [docs/10-aspnet-core.md](docs/10-aspnet-core.md)
 
