@@ -159,9 +159,7 @@ Covers: ADO.NET basics, DbContext, DbSet, LINQ-to-entities, change tracking, CRU
 
 The lightweight, fast micro-ORM.
 
-- Dapper fundamentals: CRUD and parameterized queries
-- Generic Repository Pattern with Dapper
-- Choosing between Dapper and EF Core
+Covers: Dapper fundamentals, parameterized queries, CRUD operations, multi-mapping, QueryMultiple, transactions, async, Generic Repository Pattern with Dapper, and choosing between Dapper and EF Core.
 
 ### 09. Unit Testing — [docs/09-unit-testing.md](docs/09-unit-testing.md)
 
