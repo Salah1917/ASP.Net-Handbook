@@ -61,7 +61,7 @@ Follow the topics in order. Each one builds on the ones before it.
 | 07 | EF Core (ORM) | [docs/07-ef-core/](docs/07-ef-core/) |
 | 08 | Dapper (ORM) | [docs/08-dapper.md](docs/08-dapper.md) |
 | 09 | Unit Testing | [docs/09-unit-testing.md](docs/09-unit-testing.md) |
-| 10 | ASP.NET Core | [docs/10-aspnet-core.md](docs/10-aspnet-core.md) |
+| 10 | ASP.NET Core | [docs/10-aspnet-core/](docs/10-aspnet-core/) |
 | 11 | ASP.NET Core Projects | [docs/11-aspnet-core-projects.md](docs/11-aspnet-core-projects.md) |
 | 12 | Important Topics in .NET | [docs/12-important-topics/](docs/12-important-topics/) |
 | 13 | Agile | [docs/13-agile.md](docs/13-agile.md) |
@@ -167,17 +167,15 @@ Testing code the right way.
 
 Covers: AAA pattern, naming conventions, xUnit (Fact/Theory), assertions, Moq (mocks/stubs), test doubles, testing services, exception testing, and what makes a good test.
 
-### 10. ASP.NET Core — [docs/10-aspnet-core.md](docs/10-aspnet-core.md)
+### 10. ASP.NET Core — [docs/10-aspnet-core/](docs/10-aspnet-core/)
 
-The framework itself: MVC, Web API, and everything in between.
+The framework itself: MVC, Web API, and everything in between, split into three study days.
 
-- How ASP.NET Core works: Kestrel and the request pipeline
-- Middleware: what it is, custom middleware, pipeline ordering
-- MVC: models, views, controllers, Razor syntax
-- Web API: routing, model binding, validation, action results
-- Dependency injection and the three lifetimes
-- Configuration, logging, and environments
-- Static files, forms, and view data
+- Day 1 — Foundation & middleware — [foundation-and-middleware.md](docs/10-aspnet-core/foundation-and-middleware.md)
+- Day 2 — MVC — [mvc.md](docs/10-aspnet-core/mvc.md)
+- Day 3 — Web API & services — [web-api-and-services.md](docs/10-aspnet-core/web-api-and-services.md)
+
+Covers: Kestrel and the hosting model, request pipeline, middleware (built-in and custom), MVC (models, views, controllers, Razor syntax), Web API (routing, model binding, validation, action results), dependency injection, configuration, logging, and environments.
 
 ### 11. ASP.NET Core Projects — [docs/11-aspnet-core-projects.md](docs/11-aspnet-core-projects.md)
 
@@ -412,7 +410,10 @@ asp.net-handbook/
     │   └── migrations-loading-and-performance.md
     ├── 08-dapper.md
     ├── 09-unit-testing.md
-    ├── 10-aspnet-core.md
+    ├── 10-aspnet-core/
+    │   ├── foundation-and-middleware.md
+    │   ├── mvc.md
+    │   └── web-api-and-services.md
     ├── 11-aspnet-core-projects.md
     ├── 12-important-topics/
     │   ├── repository-pattern-and-unitofwork.md

@@ -405,4 +405,4 @@ Bookstore.Tests/
 
 You can write code *and* prove it works. Now it's time to build the actual web applications: **ASP.NET Core** — the framework that handles HTTP requests, routing, middleware, dependency injection, and everything that turns C# code into a running web server.
 
-[→ 10. ASP.NET Core](../10-aspnet-core.md)
+[→ 10. ASP.NET Core](../10-aspnet-core/foundation-and-middleware.md)
