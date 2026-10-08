@@ -204,7 +204,7 @@ And the honest default: **master one SQL database deeply (you did — Topic 05/0
 
 ## Roadmap Resources
 
-From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
 
 | Database | Source | Notes | Cost | Link |
 |----------|--------|-------|------|------|
@@ -225,4 +225,4 @@ From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
 
 You can now store anything. Next: how you **expose** APIs to the world — your toolset so far is one style (REST/JSON from Topic 10). **GraphQL, SOAP, and gRPC** are the other architectural styles used in real systems, and knowing when to pick each is a senior signal.
 
-[→ 23. Web API Architectural Styles](../23-web-api-architectural-styles.md)
+[→ 23. Web API Architectural Styles](23-web-api-architectural-styles.md)

@@ -151,7 +151,7 @@ The combined workflow a professional team actually runs:
 
 ## Roadmap Resources
 
-From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
 
 | Resource | Notes | Cost | Link |
 |----------|-------|------|------|
@@ -163,4 +163,4 @@ From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
 
 Your code is now designed, tested, and deployable — but everything so far lives in SQL Server (Topic 05–07). Real systems use more than one database: **MongoDB, PostgreSQL, MySQL, and Redis** — when to reach for each, and how .NET talks to them.
 
-[→ 22. Databases: MongoDB / PostgreSQL / MySQL / Redis](../22-databases.md)
+[→ 22. Databases: MongoDB / PostgreSQL / MySQL / Redis](22-databases.md)

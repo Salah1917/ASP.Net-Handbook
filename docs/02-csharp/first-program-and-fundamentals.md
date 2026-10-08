@@ -234,7 +234,7 @@ Type each exercise, run it, and fix your own mistakes:
 
 Rules of practice: type every line yourself, run after every small change, and read every error message out loud before fixing it. Errors are information, not failure.
 
-## Resources
+## Roadmap Resources
 
 The roadmap's C# section says: **you take ONE course only** — pick the instructor you're comfortable with. They all cover the same fundamentals, so don't try to watch several at once:
 

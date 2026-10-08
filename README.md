@@ -377,12 +377,13 @@ Useful topics that didn't fit a specific track.
 
 ---
 
-## Repository Structure (Planned)
+## Repository Structure
 
 ```
 asp.net-handbook/
 ├── ASP.NET Roadmap.md            # The original roadmap this handbook is based on
 ├── README.md                     # You are here — the handbook index
+├── LICENSE                       # MIT License
 └── docs/                         # Handbook content — one file per topic/tool
     ├── 00-introduction.md
     ├── 01-git-and-github/

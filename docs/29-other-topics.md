@@ -139,7 +139,7 @@ The shape is deliberately the same as Actions — *build → test → deploy* �
 
 ## Roadmap Resources
 
-From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
 
 | Topic | Source | Notes | Cost | Link |
 |-------|--------|-------|------|------|
@@ -160,4 +160,4 @@ The roadmap's closing advice: *you can rely on this reference for anything you w
 
 The path doesn't end — the map just stops handing you stops.
 
-[→ Back to the Roadmap](../../ASP.NET%20Roadmap.md)
+[→ Back to the Roadmap](../ASP.NET%20Roadmap.md)

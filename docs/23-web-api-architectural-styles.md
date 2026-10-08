@@ -137,7 +137,7 @@ POST /BookService
 
 ## Roadmap Resources
 
-From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
 
 | Style | Source | Notes | Cost | Link |
 |-------|--------|-------|------|------|
@@ -152,4 +152,4 @@ From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
 
 One API calling another is *synchronous* — if the target is down, the caller waits or fails. Production systems decouple services with **message brokers** — RabbitMQ and Kafka — where services *publish* and *subscribe* instead of calling each other directly.
 
-[→ 24. Message Brokers](../24-message-brokers.md)
+[→ 24. Message Brokers](24-message-brokers.md)

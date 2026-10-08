@@ -156,7 +156,7 @@ Notice the connection string: `Server=db` — inside the compose network, the da
 
 ## Roadmap Resources
 
-From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
 
 | Resource | Notes | Cost | Link |
 |----------|-------|------|------|
@@ -169,4 +169,4 @@ From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
 
 Containers make your app portable. But when you have many containers — dozens of services that must restart, scale, and talk to each other — running them by hand breaks down. That orchestration problem is **Kubernetes** (Topic 25). First, though, comes real-time communication: **SignalR** — pushing updates from server to browser.
 
-[→ 18. SignalR](../18-signalr.md)
+[→ 18. SignalR](18-signalr.md)

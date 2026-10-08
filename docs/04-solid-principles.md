@@ -266,8 +266,20 @@ When you see code with long `if`/`switch` chains, methods that do five things at
 
 ---
 
+## Roadmap Resources
+
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
+
+| Resource | Notes | Cost | Link |
+|----------|-------|------|------|
+| Metigator 1 | Comprehensive playlist covering all the design principles, with a practical example on each | Free | [YouTube](https://www.youtube.com/playlist?list=PL4n1Qos4Tb6ThSyydEJTm7xJ3qEwE8Oyu) |
+| Metigator 2 | Workshop showing practically how SOLID positively affects the systems you build | Free | [YouTube](https://www.youtube.com/watch?v=c_UnR7F900s) |
+| Passionate Coders | Explains the 5 principles with a practical application of each | Free | [YouTube](https://www.youtube.com/playlist?list=PLsV97AQt78NRT1GmH2EJ-o-2_ILFM9feq) |
+
+---
+
 ## What Comes Next
 
 Your classes are clean, structured, and SOLID. The next step is persisting them: **databases** — SQL fundamentals, relational design, and the CRUD operations that power every real application.
 
-[→ 05. Databases — Day 1: SQL Fundamentals](../05-database/sql-fundamentals.md)
+[→ 05. Databases — Day 1: SQL Fundamentals](05-database/sql-fundamentals.md)

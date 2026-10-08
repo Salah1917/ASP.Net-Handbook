@@ -170,7 +170,7 @@ while (true)
 
 ## Roadmap Resources
 
-From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
 
 | Source | Notes | Cost | Link |
 |--------|-------|------|------|
@@ -185,4 +185,4 @@ From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
 
 Messages scale your services' *communication*. But when your containers (Topic 17) grow to dozens — restarting, scaling, and wiring them — running them by hand breaks down. **Kubernetes** automates that orchestration.
 
-[→ 25. Kubernetes](../25-kubernetes.md)
+[→ 25. Kubernetes](25-kubernetes.md)

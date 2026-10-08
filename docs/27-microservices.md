@@ -138,7 +138,7 @@ Monolith (well-architected) ──▶ extract ONE service when pain demands it �
 
 ## Roadmap Resources
 
-From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
 
 | Source | Notes | Cost | Link |
 |--------|-------|------|------|
@@ -152,4 +152,4 @@ From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
 
 Your services talk to each other — but how does a user *find* products? As catalogs grow, SQL `LIKE '%term%'` and indexes stop scaling. **Elasticsearch** is the dedicated search engine: indexing, relevance, and analytics at scale, integrated with .NET.
 
-[→ 28. Elasticsearch](../28-elasticsearch.md)
+[→ 28. Elasticsearch](28-elasticsearch.md)

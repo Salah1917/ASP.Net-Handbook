@@ -320,7 +320,7 @@ Type each exercise, run it, and fix your own mistakes:
 
 Rules of practice: type every line yourself, run after every small change, and read every error message out loud before fixing it.
 
-## Resources
+## Roadmap Resources
 
 The roadmap's OOP section — these complement each other, so you can take **one course as your main path** and use the others for extra depth:
 

@@ -167,7 +167,7 @@ Rule of thumb: if a tutorial says "this will cost money", do it, verify the esti
 
 ## Roadmap Resources
 
-From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
 
 | Resource | Notes | Cost | Link |
 |----------|-------|------|------|
@@ -185,4 +185,4 @@ From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
 
 So far you've mastered *technical* architecture — layers, slices, containers, and now the cloud. **DDD (Domain-Driven Design)** is a different kind of architecture: modeling the *business itself* — so your code speaks the same language as the domain experts and survives real-world business complexity.
 
-[→ 20. DDD](../20-ddd.md)
+[→ 20. DDD](20-ddd.md)

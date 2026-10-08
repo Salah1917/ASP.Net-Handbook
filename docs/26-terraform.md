@@ -188,7 +188,7 @@ They overlap on Kubernetes objects (both can declare a deployment) — the pragm
 
 ## Roadmap Resources
 
-From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
 
 | Source | Notes | Cost | Link |
 |--------|-------|------|------|
@@ -201,4 +201,4 @@ From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
 
 Everything so far assumed you were building *one* application — however well-architected. **Microservices** is where that assumption is deliberately questioned: splitting a system into independently deployable services, with all the power — and all the pain — that brings.
 
-[→ 27. Microservices](../27-microservices.md)
+[→ 27. Microservices](27-microservices.md)

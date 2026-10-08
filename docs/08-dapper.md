@@ -523,7 +523,7 @@ One more difference worth internalizing: EF Core fails at *compile time* when a 
 
 ## Roadmap Resources
 
-From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md) — follow **both** in order:
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md) — follow **both** in order:
 
 | Resource | Notes | Cost | Link |
 |----------|-------|------|------|
@@ -536,4 +536,4 @@ From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md) — follow **both** in or
 
 Your data layer is complete: SQL, LINQ, EF Core, and Dapper. But none of it matters if the code silently breaks. **Unit Testing** teaches you to prove your code works — tests first, refactoring with confidence, and mocking dependencies like the repositories you just built.
 
-[→ 09. Unit Testing](../09-unit-testing.md)
+[→ 09. Unit Testing](09-unit-testing.md)

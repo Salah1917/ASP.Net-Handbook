@@ -225,7 +225,7 @@ Refactor step by step, **with tests** (Topic 09) — patterns refactored into pl
 
 ## Roadmap Resources
 
-From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
 
 | Resource | Notes | Cost | Link |
 |----------|-------|------|------|
@@ -240,4 +240,4 @@ From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
 
 Patterns give you reusable building blocks for small structures. But as projects grow, the *overall layout* of the system matters more — how the layers sit, and how business logic stays independent of frameworks and databases. That's the question **Clean Architecture** answers next.
 
-[→ 15. Clean Architecture](../15-clean-architecture.md)
+[→ 15. Clean Architecture](15-clean-architecture.md)

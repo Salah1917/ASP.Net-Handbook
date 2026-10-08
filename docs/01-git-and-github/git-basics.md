@@ -132,7 +132,7 @@ Every .NET project should ignore at least `bin/` and `obj/` (build artifacts —
 
 > **Never commit secrets.** API keys, passwords, and connection strings in history are a security leak — even if you delete the file later, it stays in Git history. Use ignore rules, environment variables, or a secrets manager. More on this in Day 3.
 
-## Practice: Your First Repository
+## Practice Checkpoint
 
 Reading is not learning. Spend today's practice time doing this:
 
@@ -144,7 +144,7 @@ Reading is not learning. Spend today's practice time doing this:
 
 Repeat until `init → add → commit → log` feels automatic. You'll use this loop every day for the rest of your career.
 
-## Resources
+## Roadmap Resources
 
 The roadmap recommends the following for Git & GitHub. **Pick one course now** — they all cover the entire topic (all three days), so choose the instructor whose style you enjoy:
 

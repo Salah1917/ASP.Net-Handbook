@@ -145,7 +145,7 @@ SQL stays the system of record; Elasticsearch is the **search projection** built
 
 ## Roadmap Resources
 
-From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
 
 | Source | Notes | Cost | Link |
 |--------|-------|------|------|
@@ -158,4 +158,4 @@ From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
 
 You've now covered the full technical path — from C# basics to distributed search. **Other Topics** rounds out the toolbox with three practical skills every job posting expects: integration testing, and the CI/CD pipelines that ship it all — GitHub Actions and Jenkins.
 
-[→ 29. Other Topics](../29-other-topics.md)
+[→ 29. Other Topics](29-other-topics.md)

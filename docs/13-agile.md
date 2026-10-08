@@ -172,7 +172,7 @@ Being a good teammate is a **skill** — communicating blockers early, asking fo
 
 ## Roadmap Resources
 
-From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
 
 | Resource | Notes | Cost | Link |
 |----------|-------|------|------|
@@ -189,4 +189,4 @@ From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
 
 Understanding Agile means you can now navigate a professional team — and with the technical foundation from Topics 00–12 on top of that, you're a **Junior Backend .NET Developer**. The next step is the reusable solutions professional developers reach for when code gets complex: **Design Patterns** — the classic solutions to recurring design problems, and when to use (and not use) each.
 
-[→ 14. Design Patterns](../14-design-patterns.md)
+[→ 14. Design Patterns](14-design-patterns.md)

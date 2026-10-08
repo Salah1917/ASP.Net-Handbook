@@ -214,7 +214,7 @@ The honest caveat: full Clean Architecture has **real overhead** — more projec
 
 ## Roadmap Resources
 
-From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
 
 | Resource | Notes | Cost | Link |
 |----------|-------|------|------|
@@ -227,4 +227,4 @@ From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
 
 Clean Architecture organizes code by **technical layer** — Domain, Application, Infrastructure. But many teams find that layer-based organization scatters one feature across many folders. **Vertical Slice Architecture** is the alternative: organize by *feature* instead — and it's next.
 
-[→ 16. Vertical Slice Architecture](../16-vertical-slice-architecture.md)
+[→ 16. Vertical Slice Architecture](16-vertical-slice-architecture.md)

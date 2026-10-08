@@ -361,7 +361,7 @@ Notice what this proves: you tested the **business rule** (stock validation, qua
 
 ## Roadmap Resources
 
-From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
 
 | Resource | What You Get | Cost | Link |
 |----------|--------------|------|------|
@@ -382,4 +382,4 @@ You've built your first real application — congratulations. That alone qualifi
 
 The next topic introduces the **Important Topics in .NET** — the everyday tools and patterns real teams reach for, starting with the Repository Pattern & Unit of Work and moving through authentication, logging, and beyond.
 
-[→ 12. Important Topics in .NET](../12-important-topics/)
+[→ 12. Important Topics in .NET](12-important-topics/)

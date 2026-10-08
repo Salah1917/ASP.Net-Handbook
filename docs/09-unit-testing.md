@@ -401,8 +401,21 @@ Bookstore.Tests/
 
 ---
 
+## Roadmap Resources
+
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
+
+| Resource | Notes | Cost | Link |
+|----------|-------|------|------|
+| Metigator | Study both in order — enough to put you on the testing path | Free | [YouTube](https://www.youtube.com/playlist?list=PL4n1Qos4Tb6RrQpmpGWALaE1PVvWR8d3A) |
+| Passionate Coders | The second of the pair — study in order | Free | [YouTube](https://www.youtube.com/playlist?list=PLsV97AQt78NS2O4QeWFVHOOALoehl22vU) |
+| Teddy Smith | Excellent, with different testing ideas | Free | [YouTube](https://www.youtube.com/playlist?list=PL82C6-O4XrHeyeJcI5xrywgpfbrqdkQd4) |
+| Raw Coding | Excellent, with different testing ideas | Free | [YouTube](https://www.youtube.com/playlist?list=PLOeFnOV9YBa4Q1a7V5jWTGG9RSpKMYTpK) |
+
+---
+
 ## What Comes Next
 
 You can write code *and* prove it works. Now it's time to build the actual web applications: **ASP.NET Core** — the framework that handles HTTP requests, routing, middleware, dependency injection, and everything that turns C# code into a running web server.
 
-[→ 10. ASP.NET Core](../10-aspnet-core/foundation-and-middleware.md)
+[→ 10. ASP.NET Core](10-aspnet-core/foundation-and-middleware.md)

@@ -153,7 +153,7 @@ DDD is powerful — and often over-applied:
 
 ## Roadmap Resources
 
-From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
 
 | Resource | Notes | Cost | Link |
 |----------|-------|------|------|
@@ -169,4 +169,4 @@ From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
 
 DDD gives you a rich, tested-able domain. **TDD (Test-Driven Development)** is the workflow that *forces* that testing habit in — write the failing test first, watch it fail, then write just enough code to make it pass. Combined with the architecture patterns you now know, it's how disciplined teams build.
 
-[→ 21. TDD](../21-tdd.md)
+[→ 21. TDD](21-tdd.md)

@@ -189,7 +189,7 @@ And on your machine: **Docker Desktop bundles a single-node Kubernetes cluster**
 
 ## Roadmap Resources
 
-From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
 
 | Source | Notes | Cost | Link |
 |--------|-------|------|------|
@@ -203,4 +203,4 @@ From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
 
 Kubernetes gives you resilient deployments — but the cloud resources under them (VMs, databases, load balancers) are still created by hand-clicking portals. **Terraform** makes infrastructure itself code: declared, versioned, and reproducible.
 
-[→ 26. Terraform](../26-terraform.md)
+[→ 26. Terraform](26-terraform.md)

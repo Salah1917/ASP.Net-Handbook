@@ -161,7 +161,7 @@ There's no "best" — there's *best for this system*. These names mostly describ
 
 ## Roadmap Resources
 
-From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
 
 | Resource | Notes | Cost | Link |
 |----------|-------|------|------|
@@ -175,4 +175,4 @@ From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
 
 Your code is now well-structured and testable. But it still runs *on your machine*. The next topics get it into production: **Docker** — containerizing your ASP.NET Core apps so they run identically anywhere, from your laptop to the cloud.
 
-[→ 17. Docker](../17-docker.md)
+[→ 17. Docker](17-docker.md)

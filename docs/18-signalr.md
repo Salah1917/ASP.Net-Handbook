@@ -183,7 +183,7 @@ SignalR works perfectly in **one server**. But when you scale to **multiple serv
 
 ## Roadmap Resources
 
-From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
+From the [ASP.NET Roadmap](../ASP.NET%20Roadmap.md):
 
 | Resource | Notes | Cost | Link |
 |----------|-------|------|------|
@@ -199,4 +199,4 @@ From the [ASP.NET Roadmap](../../ASP.NET%20Roadmap.md):
 
 Your app is real-time and containerized — but it still runs on your own hardware. Production apps run in the cloud: **Azure, AWS, or GCP** — deploying, scaling, and managing .NET apps on managed infrastructure.
 
-[→ 19. Cloud: Azure / AWS / GCP](../19-cloud.md)
+[→ 19. Cloud: Azure / AWS / GCP](19-cloud.md)
